@@ -2,7 +2,7 @@ import { useEffect, useRef } from 'react';
 import { SOCIAL_MEDIA_SAMPLES } from '../data/portfolio';
 import { ResilientImage } from './ResilientImage';
 
-// Repeat 2x (12 cards total) so the curved ring fills ultra-wide viewports seamlessly
+// Repeat 2x so the curved ring fills wide viewports seamlessly
 const CAROUSEL_ITEMS = [...SOCIAL_MEDIA_SAMPLES, ...SOCIAL_MEDIA_SAMPLES];
 
 export function CurvedHeroCarousel() {
@@ -31,7 +31,7 @@ export function CurvedHeroCarousel() {
         const totalTrack = CAROUSEL_ITEMS.length * step;
 
         if (!mediaQuery.matches) {
-          const speed = isPausedRef.current ? 14 : 46;
+          const speed = isPausedRef.current ? 14 : 44;
           offset = (offset + speed * dt) % totalTrack;
         }
 
@@ -42,15 +42,12 @@ export function CurvedHeroCarousel() {
           const el = cardRefs.current[i];
           if (!el) continue;
 
-          // Wrap each card smoothly around center [-halfTrack, halfTrack]
           let x = ((i * step - offset) % totalTrack + totalTrack) % totalTrack;
           if (x > halfTrack) x -= totalTrack;
 
           const norm = x / radiusDenom;
           const clampedNorm = Math.max(-1.6, Math.min(1.6, norm));
 
-          // Concave 3D curved wall matching the reference:
-          // outer edges angle inward toward center and lift subtly
           const rotateY = -clampedNorm * 23;
           const translateZ = clampedNorm * clampedNorm * 105;
           const translateY = -clampedNorm * clampedNorm * 22;
@@ -96,7 +93,7 @@ export function CurvedHeroCarousel() {
             ref={(el) => {
               cardRefs.current[idx] = el;
             }}
-            className="absolute bottom-0 w-[165px] sm:w-[210px] md:w-[248px] h-[230px] sm:h-[285px] md:h-[330px] lg:h-[355px] rounded-[20px] sm:rounded-[24px] overflow-hidden border border-[#D946EF]/30 bg-[#140D24] shadow-[0_24px_60px_rgba(0,0,0,0.85)]"
+            className="absolute bottom-0 w-[165px] sm:w-[210px] md:w-[248px] h-[230px] sm:h-[285px] md:h-[330px] lg:h-[355px] rounded-xl overflow-hidden border border-[#F5F2EB]/15 bg-[#1A1815] shadow-[0_18px_40px_rgba(0,0,0,0.6)]"
             style={{
               willChange: 'transform',
               backfaceVisibility: 'hidden',
@@ -105,17 +102,17 @@ export function CurvedHeroCarousel() {
             <ResilientImage
               src={item.src}
               alt={item.alt}
-              fallbackLabel="Social Media Sample"
+              fallbackLabel="Campaign Visual"
               className="w-full h-full object-cover object-top block"
             />
           </div>
         ))}
       </div>
 
-      {/* Subtle bottom vignette blending cleanly into #0A0612 */}
+      {/* Bottom edge blend into #11100E */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-[#0A0612] via-[#0A0612]/55 to-transparent z-[90]"
+        className="pointer-events-none absolute inset-x-0 bottom-0 h-14 bg-gradient-to-t from-[#11100E] via-[#11100E]/60 to-transparent z-[90]"
       />
     </div>
   );

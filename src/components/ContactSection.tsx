@@ -98,23 +98,20 @@ export function ContactSection({
   return (
     <section
       id="contact"
-      className="bg-[#0A0612] border-t border-[#D946EF]/15 px-5 sm:px-8 md:px-10 py-20 sm:py-28 relative z-10"
+      className="bg-[#11100E] border-t border-[#F5F2EB]/10 px-5 sm:px-8 md:px-10 py-20 sm:py-28 relative z-10"
     >
       <div className="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-stretch">
         {/* Left column: Headline, value proposition & direct Email / WhatsApp channels */}
         <div className="lg:col-span-5 flex flex-col justify-between gap-8">
-          <FadeIn delay={0} y={32}>
+          <FadeIn delay={0} y={24}>
             <div>
-              <span className="block text-xs sm:text-sm uppercase tracking-widest text-[#F472B6] mb-3">
-                Start a Project &middot; 24h Strategy Reply
-              </span>
               <h2
-                className="hero-heading font-black uppercase leading-[0.94] tracking-tight mb-5"
-                style={{ fontSize: 'clamp(2.5rem, 6.2vw, 5.2rem)' }}
+                className="font-display font-bold text-[#F5F2EB] leading-[0.95] mb-5"
+                style={{ fontSize: 'clamp(2.5rem, 5.8vw, 4.6rem)' }}
               >
                 Let&rsquo;s Grow Your Brand
               </h2>
-              <p className="text-sm sm:text-base font-light text-[#A89BBF] leading-relaxed max-w-md">
+              <p className="text-sm sm:text-base font-normal text-[#A8A298] leading-relaxed max-w-md">
                 Tell me what you&rsquo;re building&mdash;whether you need
                 scroll-stopping Meta ads, Page-1 Google SEO, persuasive copy,
                 or a Figma UI/UX overhaul, you&rsquo;ll get an actionable
@@ -123,52 +120,52 @@ export function ContactSection({
             </div>
           </FadeIn>
 
-          <FadeIn delay={0.12} y={24}>
-            <div className="flex flex-col gap-3.5 pt-2">
-              <span className="text-xs uppercase tracking-widest text-[#A89BBF]">
+          <FadeIn delay={0.1} y={18}>
+            <div className="flex flex-col gap-3 pt-2">
+              <span className="text-xs font-medium text-[#A8A298]">
                 Prefer direct messaging?
               </span>
 
               <a
                 href={mailtoHref}
-                className="group rounded-[22px] border border-[#D946EF]/25 bg-[#140D24] hover:border-[#E879F9]/65 px-5 py-4 flex items-center justify-between gap-4 transition-colors"
+                className="group rounded-xl border border-[#F5F2EB]/12 bg-[#181613] hover:border-[#D94E28]/70 px-5 py-4 flex items-center justify-between gap-4 transition-colors"
               >
                 <div className="flex items-center gap-3.5 min-w-0">
-                  <div className="w-10 h-10 rounded-xl bg-[#1D1333] border border-[#D946EF]/30 flex items-center justify-center text-[#E879F9] shrink-0">
+                  <div className="w-10 h-10 rounded-lg bg-[#221F1B] border border-[#F5F2EB]/10 flex items-center justify-center text-[#E05A33] shrink-0">
                     <Mail className="w-4 h-4" />
                   </div>
                   <div className="min-w-0">
-                    <div className="text-xs uppercase tracking-wider text-[#A89BBF]">
+                    <div className="text-xs text-[#A8A298]">
                       Email Directly
                     </div>
-                    <div className="text-sm sm:text-base font-medium text-[#FAF5FF] truncate">
+                    <div className="text-sm sm:text-base font-medium text-[#F5F2EB] truncate">
                       {EMAIL_ADDRESS}
                     </div>
                   </div>
                 </div>
-                <ArrowUpRight className="w-4 h-4 text-[#E879F9] group-hover:text-[#F472B6] shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                <ArrowUpRight className="w-4 h-4 text-[#A8A298] group-hover:text-[#E05A33] shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
 
               <a
                 href={whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="group rounded-[22px] border border-[#D946EF]/25 bg-[#140D24] hover:border-[#E879F9]/65 px-5 py-4 flex items-center justify-between gap-4 transition-colors"
+                className="group rounded-xl border border-[#F5F2EB]/12 bg-[#181613] hover:border-[#D94E28]/70 px-5 py-4 flex items-center justify-between gap-4 transition-colors"
               >
                 <div className="flex items-center gap-3.5 min-w-0">
-                  <div className="w-10 h-10 rounded-xl bg-[#1D1333] border border-[#D946EF]/30 flex items-center justify-center text-[#F472B6] shrink-0">
+                  <div className="w-10 h-10 rounded-lg bg-[#221F1B] border border-[#F5F2EB]/10 flex items-center justify-center text-[#E05A33] shrink-0">
                     <MessageCircle className="w-4 h-4" />
                   </div>
                   <div className="min-w-0">
-                    <div className="text-xs uppercase tracking-wider text-[#A89BBF]">
+                    <div className="text-xs text-[#A8A298]">
                       WhatsApp Directly
                     </div>
-                    <div className="text-sm sm:text-base font-medium text-[#FAF5FF] tabular-nums truncate">
+                    <div className="text-sm sm:text-base font-medium text-[#F5F2EB] tabular-nums truncate">
                       {WHATSAPP_DISPLAY}
                     </div>
                   </div>
                 </div>
-                <ArrowUpRight className="w-4 h-4 text-[#E879F9] group-hover:text-[#F472B6] shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                <ArrowUpRight className="w-4 h-4 text-[#A8A298] group-hover:text-[#E05A33] shrink-0 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </a>
             </div>
           </FadeIn>
@@ -176,23 +173,23 @@ export function ContactSection({
 
         {/* Right column: Inline Contact Form */}
         <div className="lg:col-span-7">
-          <FadeIn delay={0.1} y={32} className="h-full">
-            <div className="h-full rounded-[32px] sm:rounded-[40px] border border-[#D946EF]/30 bg-[#140D24] p-6 sm:p-9 flex flex-col justify-between">
+          <FadeIn delay={0.08} y={24} className="h-full">
+            <div className="h-full rounded-2xl border border-[#F5F2EB]/12 bg-[#181613] p-6 sm:p-9 flex flex-col justify-between">
               {submitted ? (
                 <div className="my-auto py-10 text-center flex flex-col items-center">
-                  <div className="w-14 h-14 rounded-full border-2 border-[#D946EF] flex items-center justify-center mb-6">
-                    <Check className="w-7 h-7 text-[#E879F9]" />
+                  <div className="w-12 h-12 rounded-lg border border-[#D94E28] bg-[#D94E28]/15 flex items-center justify-center mb-5">
+                    <Check className="w-6 h-6 text-[#E05A33]" />
                   </div>
-                  <h3 className="hero-heading text-3xl sm:text-4xl font-black uppercase tracking-tight mb-3">
+                  <h3 className="font-display text-3xl sm:text-4xl font-bold text-[#F5F2EB] mb-3">
                     Brief Received
                   </h3>
-                  <p className="text-sm sm:text-base text-[#A89BBF] font-light max-w-md leading-relaxed mb-7">
+                  <p className="text-sm sm:text-base text-[#A8A298] font-normal max-w-md leading-relaxed mb-7">
                     Thanks {name}. Your{' '}
-                    <span className="text-[#FAF5FF] font-normal">
+                    <span className="text-[#F5F2EB] font-medium">
                       {selectedService}
                     </span>{' '}
-                    inquiry is ready — Shafaq Akbar will follow up at{' '}
-                    <span className="text-[#FAF5FF] font-normal">{email}</span>.
+                    inquiry is ready &mdash; Shafaq Akbar will follow up at{' '}
+                    <span className="text-[#F5F2EB] font-medium">{email}</span>.
                     You can also push this brief straight to WhatsApp or Email:
                   </p>
 
@@ -201,14 +198,14 @@ export function ContactSection({
                       href={whatsappHref}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-2 rounded-full bg-[#C026D3] hover:bg-[#D946EF] text-white px-6 py-2.5 text-xs uppercase tracking-widest font-medium transition-colors"
+                      className="inline-flex items-center gap-2 rounded-lg bg-[#D94E28] hover:bg-[#C04220] text-[#FAF7F2] px-5 py-2.5 text-sm font-medium transition-colors"
                     >
                       <MessageCircle className="w-4 h-4" />
                       <span>Open in WhatsApp</span>
                     </a>
                     <a
                       href={mailtoHref}
-                      className="inline-flex items-center gap-2 rounded-full border border-[#D946EF]/50 hover:border-[#F472B6] text-[#FAF5FF] px-6 py-2.5 text-xs uppercase tracking-widest font-medium transition-colors"
+                      className="inline-flex items-center gap-2 rounded-lg border border-[#F5F2EB]/20 hover:border-[#D94E28] text-[#F5F2EB] px-5 py-2.5 text-sm font-medium transition-colors"
                     >
                       <Mail className="w-4 h-4" />
                       <span>Open Email App</span>
@@ -218,7 +215,7 @@ export function ContactSection({
                   <button
                     type="button"
                     onClick={handleReset}
-                    className="text-xs uppercase tracking-widest text-[#A89BBF] hover:text-[#FAF5FF] underline underline-offset-4 cursor-pointer bg-transparent border-0"
+                    className="text-xs font-medium text-[#A8A298] hover:text-[#F5F2EB] underline underline-offset-4 cursor-pointer bg-transparent border-0"
                   >
                     Send Another Inquiry
                   </button>
@@ -233,7 +230,7 @@ export function ContactSection({
                     <div>
                       <label
                         htmlFor="inline-contact-name"
-                        className="block text-xs uppercase tracking-wider text-[#A89BBF] mb-1.5"
+                        className="block text-xs font-medium text-[#A8A298] mb-1.5"
                       >
                         Your Name
                       </label>
@@ -248,14 +245,14 @@ export function ContactSection({
                           if (errorText) setErrorText('');
                         }}
                         placeholder="Alex Morgan"
-                        className="w-full rounded-2xl bg-[#0D0818] border border-[#D946EF]/25 px-4 py-3 text-sm text-[#FAF5FF] placeholder:text-[#A89BBF]/50 focus:outline-none focus:border-[#E879F9]"
+                        className="w-full rounded-lg bg-[#11100E] border border-[#F5F2EB]/15 px-4 py-3 text-sm text-[#F5F2EB] placeholder:text-[#A8A298]/50 focus:outline-none focus:border-[#D94E28]"
                       />
                     </div>
 
                     <div>
                       <label
                         htmlFor="inline-contact-email"
-                        className="block text-xs uppercase tracking-wider text-[#A89BBF] mb-1.5"
+                        className="block text-xs font-medium text-[#A8A298] mb-1.5"
                       >
                         Work Email
                       </label>
@@ -269,13 +266,13 @@ export function ContactSection({
                           if (errorText) setErrorText('');
                         }}
                         placeholder="alex@company.com"
-                        className="w-full rounded-2xl bg-[#0D0818] border border-[#D946EF]/25 px-4 py-3 text-sm text-[#FAF5FF] placeholder:text-[#A89BBF]/50 focus:outline-none focus:border-[#E879F9]"
+                        className="w-full rounded-lg bg-[#11100E] border border-[#F5F2EB]/15 px-4 py-3 text-sm text-[#F5F2EB] placeholder:text-[#A8A298]/50 focus:outline-none focus:border-[#D94E28]"
                       />
                     </div>
                   </div>
 
                   <div>
-                    <span className="block text-xs uppercase tracking-wider text-[#A89BBF] mb-2">
+                    <span className="block text-xs font-medium text-[#A8A298] mb-2">
                       Service Needed
                     </span>
                     <div className="flex flex-wrap gap-2">
@@ -286,10 +283,10 @@ export function ContactSection({
                             key={service.number}
                             type="button"
                             onClick={() => setSelectedService(service.name)}
-                            className={`px-3.5 py-2 rounded-xl text-xs uppercase tracking-wider border transition-colors cursor-pointer whitespace-nowrap ${
+                            className={`px-3.5 py-2 rounded-lg text-xs border transition-colors cursor-pointer whitespace-nowrap ${
                               active
-                                ? 'bg-[#C026D3] text-white border-[#C026D3] font-medium'
-                                : 'bg-[#0D0818] text-[#A89BBF] border-[#D946EF]/25 hover:border-[#F472B6]/70 hover:text-[#FAF5FF]'
+                                ? 'bg-[#D94E28] text-[#FAF7F2] border-[#D94E28] font-medium'
+                                : 'bg-[#11100E] text-[#A8A298] border-[#F5F2EB]/12 hover:border-[#F5F2EB]/35 hover:text-[#F5F2EB]'
                             }`}
                           >
                             {service.name}
@@ -302,7 +299,7 @@ export function ContactSection({
                   <div>
                     <label
                       htmlFor="inline-contact-message"
-                      className="block text-xs uppercase tracking-wider text-[#A89BBF] mb-1.5"
+                      className="block text-xs font-medium text-[#A8A298] mb-1.5"
                     >
                       Project Brief
                     </label>
@@ -312,50 +309,42 @@ export function ContactSection({
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
                       placeholder="Tell Shafaq about your brand, current bottlenecks, and timeline..."
-                      className="w-full rounded-2xl bg-[#0D0818] border border-[#D946EF]/25 px-4 py-3 text-sm text-[#FAF5FF] placeholder:text-[#A89BBF]/50 focus:outline-none focus:border-[#E879F9] resize-none"
+                      className="w-full rounded-lg bg-[#11100E] border border-[#F5F2EB]/15 px-4 py-3 text-sm text-[#F5F2EB] placeholder:text-[#A8A298]/50 focus:outline-none focus:border-[#D94E28] resize-none"
                     />
                   </div>
 
                   {errorText && (
                     <p
                       role="alert"
-                      className="text-xs sm:text-sm text-[#F472B6] font-medium"
+                      className="text-xs sm:text-sm text-[#E05A33] font-medium"
                     >
                       {errorText}
                     </p>
                   )}
 
-                  <div className="pt-2 flex flex-wrap items-center justify-between gap-4 border-t border-[#FAF5FF]/10">
-                    <div className="flex flex-wrap items-center gap-4 text-xs uppercase tracking-wider text-[#A89BBF]">
+                  <div className="pt-3 flex flex-wrap items-center justify-between gap-4 border-t border-[#F5F2EB]/10">
+                    <div className="flex flex-wrap items-center gap-4 text-xs font-medium text-[#A8A298]">
                       <a
                         href={whatsappHref}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 hover:text-[#F472B6] transition-colors"
+                        className="inline-flex items-center gap-1.5 hover:text-[#F5F2EB] transition-colors"
                       >
-                        <MessageCircle className="w-3.5 h-3.5" />
+                        <MessageCircle className="w-3.5 h-3.5 text-[#E05A33]" />
                         <span>Send via WhatsApp</span>
                       </a>
                       <a
                         href={mailtoHref}
-                        className="inline-flex items-center gap-1.5 hover:text-[#F472B6] transition-colors"
+                        className="inline-flex items-center gap-1.5 hover:text-[#F5F2EB] transition-colors"
                       >
-                        <Mail className="w-3.5 h-3.5" />
+                        <Mail className="w-3.5 h-3.5 text-[#E05A33]" />
                         <span>Send via Email</span>
                       </a>
                     </div>
 
                     <button
                       type="submit"
-                      className="rounded-full text-white font-semibold uppercase tracking-widest px-8 py-3 text-xs sm:text-sm cursor-pointer whitespace-nowrap shrink-0"
-                      style={{
-                        background:
-                          'linear-gradient(123deg, #7E22CE 0%, #C026D3 50%, #F43F5E 100%)',
-                        boxShadow:
-                          '0px 8px 28px rgba(192, 38, 211, 0.42), 0px 2px 10px rgba(244, 114, 182, 0.3) inset',
-                        outline: '1.5px solid rgba(250, 245, 255, 0.45)',
-                        outlineOffset: '-3px',
-                      }}
+                      className="rounded-lg bg-[#D94E28] hover:bg-[#C04220] text-[#FAF7F2] font-medium tracking-wide px-7 py-3 text-sm cursor-pointer whitespace-nowrap shrink-0 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E05A33]"
                     >
                       Send Inquiry
                     </button>

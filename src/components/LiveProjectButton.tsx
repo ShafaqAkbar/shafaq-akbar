@@ -10,10 +10,9 @@ export function LiveProjectButton({ onClick, className = '' }: LiveProjectButton
     <motion.button
       type="button"
       onClick={onClick}
-      whileHover={{ scale: 1.02 }}
       whileTap={{ scale: 0.98 }}
-      transition={{ duration: 0.18, ease: [0.16, 1, 0.3, 1] }}
-      className={`rounded-full border-2 border-[#D946EF] text-[#FAF5FF] font-medium uppercase tracking-widest px-8 py-3 sm:px-10 sm:py-3.5 text-sm sm:text-base hover:bg-[#D946EF]/20 transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F0ABFC] ${className}`}
+      transition={{ duration: 0.16, ease: [0.16, 1, 0.3, 1] }}
+      className={`rounded-lg border border-[#F5F2EB]/25 hover:border-[#D94E28] hover:bg-[#D94E28]/10 text-[#F5F2EB] font-medium tracking-wide px-5 py-2.5 text-sm transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D94E28] ${className}`}
     >
       Explore Work
     </motion.button>

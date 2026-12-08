@@ -76,7 +76,7 @@ export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <div
-        className="min-h-screen bg-[#0A0612] text-[#FAF5FF]"
+        className="min-h-screen bg-[#11100E] text-[#F5F2EB]"
         style={{ overflowX: 'clip' }}
       >
         <PortfolioCover isOpen={showCover} onEnter={handleEnterPortfolio} />
@@ -103,48 +103,48 @@ export default function App() {
           />
         </main>
 
-        <footer className="bg-[#0A0612] border-t border-[#D946EF]/20 px-6 md:px-10 py-8 text-xs uppercase tracking-widest text-[#A89BBF]">
+        <footer className="bg-[#11100E] border-t border-[#F5F2EB]/10 px-6 md:px-10 py-8 text-xs font-medium text-[#A8A298]">
           <FadeIn
             delay={0.05}
-            y={20}
-            className="flex flex-col sm:flex-row items-center justify-between gap-4"
+            y={16}
+            className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-4 text-center lg:text-left"
           >
-            <span>&copy; 2026 Shafaq Akbar &mdash; Growth, Content &amp; UI/UX Strategist</span>
-            <div className="flex items-center gap-6">
+            <span>&copy; 2026 Shafaq Akbar &mdash; Social Media Strategist &middot; Content &amp; Growth</span>
+            <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
               <a
                 href="#about"
-                className="hover:text-[#F472B6] transition-colors duration-200"
+                className="hover:text-[#F5F2EB] transition-colors duration-150"
               >
                 About
               </a>
               <a
                 href="#services"
-                className="hover:text-[#F472B6] transition-colors duration-200"
+                className="hover:text-[#F5F2EB] transition-colors duration-150"
               >
                 Services
               </a>
               <a
                 href="#projects"
-                className="hover:text-[#F472B6] transition-colors duration-200"
+                className="hover:text-[#F5F2EB] transition-colors duration-150"
               >
                 Projects
               </a>
               <a
                 href="#tools"
-                className="hover:text-[#F472B6] transition-colors duration-200"
+                className="hover:text-[#F5F2EB] transition-colors duration-150"
               >
                 Tools
               </a>
               <a
                 href="#testimonials"
-                className="hover:text-[#F472B6] transition-colors duration-200"
+                className="hover:text-[#F5F2EB] transition-colors duration-150"
               >
                 Reviews
               </a>
               <button
                 type="button"
                 onClick={() => handleOpenContact()}
-                className="hover:text-[#F472B6] transition-colors duration-200 uppercase cursor-pointer bg-transparent border-0"
+                className="hover:text-[#F5F2EB] transition-colors duration-150 cursor-pointer bg-transparent border-0"
               >
                 Contact
               </button>
@@ -154,7 +154,7 @@ export default function App() {
                   window.scrollTo({ top: 0, behavior: 'auto' });
                   setShowCover(true);
                 }}
-                className="hover:text-[#F472B6] transition-colors duration-200 uppercase cursor-pointer bg-transparent border-0"
+                className="hover:text-[#E05A33] transition-colors duration-150 cursor-pointer bg-transparent border-0"
               >
                 Cover
               </button>

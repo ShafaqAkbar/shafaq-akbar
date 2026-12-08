@@ -12,21 +12,25 @@
   html,
   body,
   #root {
-    background-color: #0A0612;
-    font-family: 'Kanit', sans-serif;
-    color: #FAF5FF;
+    background-color: #11100E;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: #F5F2EB;
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    accent-color: #D94E28;
+  }
+
+  ::selection {
+    background-color: #D94E28;
+    color: #FAF7F2;
   }
 }
 
-.hero-heading {
-  background: linear-gradient(180deg, #F0ABFC 0%, #FAF5FF 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  color: transparent;
+.font-display {
+  font-family: 'Fraunces', Georgia, serif;
+  font-optical-sizing: auto;
+  letter-spacing: -0.025em;
 }
 
 @keyframes marquee-left {
@@ -70,4 +74,3 @@
     animation: none;
   }
 }
-

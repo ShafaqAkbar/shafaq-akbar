@@ -12,7 +12,7 @@ const TRUSTED_BRANDS: TrustedBrand[] = [
   {
     id: 'aurelia',
     name: 'AURELIA',
-    wordmarkClass: 'tracking-[0.22em] font-semibold',
+    wordmarkClass: 'tracking-[0.2em] font-semibold',
     mark: (
       <svg viewBox="0 0 28 28" fill="none" className="w-6 h-6 sm:w-7 sm:h-7 shrink-0" aria-hidden="true">
         <circle cx="14" cy="14" r="10.5" stroke="currentColor" strokeWidth="1.5" />
@@ -46,7 +46,7 @@ const TRUSTED_BRANDS: TrustedBrand[] = [
   {
     id: 'strata',
     name: 'STRATA',
-    wordmarkClass: 'tracking-[0.18em] font-bold',
+    wordmarkClass: 'tracking-[0.16em] font-bold',
     mark: (
       <svg viewBox="0 0 28 28" fill="none" className="w-6 h-6 sm:w-7 sm:h-7 shrink-0" aria-hidden="true">
         <path
@@ -75,7 +75,7 @@ const TRUSTED_BRANDS: TrustedBrand[] = [
   {
     id: 'kora',
     name: 'KORA',
-    wordmarkClass: 'tracking-[0.2em] font-semibold',
+    wordmarkClass: 'tracking-[0.18em] font-semibold',
     mark: (
       <svg viewBox="0 0 28 28" fill="none" className="w-6 h-6 sm:w-7 sm:h-7 shrink-0" aria-hidden="true">
         <circle cx="14" cy="14" r="10.5" stroke="currentColor" strokeWidth="1.5" />
@@ -91,7 +91,7 @@ const TRUSTED_BRANDS: TrustedBrand[] = [
   {
     id: 'kova',
     name: 'KOVA',
-    wordmarkClass: 'tracking-[0.2em] font-black',
+    wordmarkClass: 'tracking-[0.18em] font-bold',
     mark: (
       <svg viewBox="0 0 28 28" fill="none" className="w-6 h-6 sm:w-7 sm:h-7 shrink-0" aria-hidden="true">
         <path d="M6 21 L12 7 L16 14 L22 7" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
@@ -102,7 +102,7 @@ const TRUSTED_BRANDS: TrustedBrand[] = [
   {
     id: 'harbor',
     name: 'HARBOR',
-    wordmarkClass: 'tracking-[0.16em] font-semibold',
+    wordmarkClass: 'tracking-[0.14em] font-semibold',
     mark: (
       <svg viewBox="0 0 28 28" fill="none" className="w-6 h-6 sm:w-7 sm:h-7 shrink-0" aria-hidden="true">
         <path d="M6 22 V6" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
@@ -116,7 +116,7 @@ const TRUSTED_BRANDS: TrustedBrand[] = [
   {
     id: 'forma',
     name: 'FORMA',
-    wordmarkClass: 'tracking-[0.16em] font-bold',
+    wordmarkClass: 'tracking-[0.15em] font-bold',
     mark: (
       <svg viewBox="0 0 28 28" fill="none" className="w-6 h-6 sm:w-7 sm:h-7 shrink-0" aria-hidden="true">
         <rect x="4.5" y="4.5" width="19" height="19" stroke="currentColor" strokeWidth="1.5" />
@@ -128,7 +128,7 @@ const TRUSTED_BRANDS: TrustedBrand[] = [
   {
     id: 'onda',
     name: 'ONDA',
-    wordmarkClass: 'tracking-[0.24em] font-semibold',
+    wordmarkClass: 'tracking-[0.2em] font-semibold',
     mark: (
       <svg viewBox="0 0 28 28" fill="none" className="w-6 h-6 sm:w-7 sm:h-7 shrink-0" aria-hidden="true">
         <path d="M5 12 Q9.5 7 14 12 T23 12" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" />
@@ -139,7 +139,7 @@ const TRUSTED_BRANDS: TrustedBrand[] = [
   {
     id: 'orbis',
     name: 'ORBIS',
-    wordmarkClass: 'tracking-[0.22em] font-semibold',
+    wordmarkClass: 'tracking-[0.2em] font-semibold',
     mark: (
       <svg viewBox="0 0 28 28" fill="none" className="w-6 h-6 sm:w-7 sm:h-7 shrink-0" aria-hidden="true">
         <circle cx="14" cy="14" r="10" stroke="currentColor" strokeWidth="1.5" />
@@ -151,7 +151,7 @@ const TRUSTED_BRANDS: TrustedBrand[] = [
   {
     id: 'verve',
     name: 'VERVE',
-    wordmarkClass: 'tracking-[0.18em] font-black italic',
+    wordmarkClass: 'tracking-[0.16em] font-bold italic',
     mark: (
       <svg viewBox="0 0 28 28" fill="none" className="w-6 h-6 sm:w-7 sm:h-7 shrink-0" aria-hidden="true">
         <path
@@ -173,7 +173,7 @@ const TRUSTED_BRANDS: TrustedBrand[] = [
   {
     id: 'kura',
     name: 'KURA',
-    wordmarkClass: 'tracking-[0.2em] font-bold',
+    wordmarkClass: 'tracking-[0.18em] font-bold',
     mark: (
       <svg viewBox="0 0 28 28" fill="none" className="w-6 h-6 sm:w-7 sm:h-7 shrink-0" aria-hidden="true">
         <rect x="6" y="6" width="16" height="16" rx="4" stroke="currentColor" strokeWidth="1.5" />
@@ -184,7 +184,7 @@ const TRUSTED_BRANDS: TrustedBrand[] = [
   {
     id: 'meridian',
     name: 'MERIDIAN',
-    wordmarkClass: 'tracking-[0.15em] font-semibold',
+    wordmarkClass: 'tracking-[0.14em] font-semibold',
     mark: (
       <svg viewBox="0 0 28 28" fill="none" className="w-6 h-6 sm:w-7 sm:h-7 shrink-0" aria-hidden="true">
         <path d="M5 21 L10 9 L14 16 L18 9 L23 21" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" />
@@ -197,43 +197,32 @@ export function TrustedBySection() {
   return (
     <section
       aria-label="Trusted by brands and clients"
-      className="bg-[#0A0612] border-y border-[#D946EF]/15 py-10 sm:py-12 relative z-10 overflow-hidden"
+      className="bg-[#11100E] border-y border-[#F5F2EB]/10 py-10 sm:py-12 relative z-10 overflow-hidden"
     >
-      <FadeIn delay={0} y={16}>
-        <div className="max-w-4xl mx-auto px-5 sm:px-8 mb-7 sm:mb-9 flex items-center gap-4 sm:gap-6">
-          <div
-            aria-hidden="true"
-            className="h-[1px] flex-1 bg-gradient-to-r from-transparent to-[#D946EF]/35"
-          />
-          <span className="text-[11px] sm:text-xs uppercase tracking-[0.28em] text-[#E879F9]/85 font-medium whitespace-nowrap">
-            Trusted By 50+ Global Brands
-          </span>
-          <div
-            aria-hidden="true"
-            className="h-[1px] flex-1 bg-gradient-to-l from-transparent to-[#D946EF]/35"
-          />
-        </div>
+      <FadeIn delay={0} y={14}>
+        <p className="text-center text-xs sm:text-sm font-medium text-[#A8A298] mb-7 sm:mb-8 px-5">
+          Trusted by 50+ global teams and founders
+        </p>
       </FadeIn>
 
-      <FadeIn delay={0.12} y={24}>
+      <FadeIn delay={0.08} y={18}>
         <div className="relative marquee-row overflow-hidden">
-          {/* Soft left & right edge fade masks */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 left-0 w-12 sm:w-28 md:w-40 bg-gradient-to-r from-[#0A0612] to-transparent z-20"
+            className="pointer-events-none absolute inset-y-0 left-0 w-12 sm:w-28 md:w-40 bg-gradient-to-r from-[#11100E] to-transparent z-20"
           />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 right-0 w-12 sm:w-28 md:w-40 bg-gradient-to-l from-[#0A0612] to-transparent z-20"
+            className="pointer-events-none absolute inset-y-0 right-0 w-12 sm:w-28 md:w-40 bg-gradient-to-l from-[#11100E] to-transparent z-20"
           />
 
           <div className="marquee-track-left flex items-center gap-12 sm:gap-16 md:gap-20 w-max py-1">
             {[...TRUSTED_BRANDS, ...TRUSTED_BRANDS].map((brand, idx) => (
               <div
                 key={`${brand.id}-${idx}`}
-                className="group inline-flex items-center gap-3 text-[#A89BBF]/85 hover:text-[#FAF5FF] transition-all duration-200 hover:scale-[1.04] select-none shrink-0 cursor-default"
+                className="group inline-flex items-center gap-3 text-[#A8A298] hover:text-[#F5F2EB] transition-colors duration-150 select-none shrink-0 cursor-default"
               >
-                <span className="text-[#E879F9]/80 group-hover:text-[#F472B6] transition-colors duration-200">
+                <span className="text-[#A8A298] group-hover:text-[#E05A33] transition-colors duration-150">
                   {brand.mark}
                 </span>
                 <span

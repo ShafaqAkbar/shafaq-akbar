@@ -23,11 +23,11 @@ export function ResilientImage({
       <div
         role="img"
         aria-label={alt || fallbackLabel || 'Portfolio media'}
-        className={`flex flex-col items-center justify-center bg-gradient-to-br from-[#1D1333] via-[#140D24] to-[#0A0612] border border-[#D946EF]/25 text-[#A89BBF] select-none ${className}`}
+        className={`flex flex-col items-center justify-center bg-[#1A1815] border border-[#F5F2EB]/15 text-[#A8A298] select-none ${className}`}
       >
-        <Layers className="w-6 h-6 mb-2 opacity-60" strokeWidth={1.5} />
+        <Layers className="w-5 h-5 mb-2 opacity-60" strokeWidth={1.5} />
         {(fallbackLabel || alt) && (
-          <span className="text-xs uppercase tracking-widest px-4 text-center line-clamp-2">
+          <span className="text-xs tracking-wide px-4 text-center line-clamp-2">
             {fallbackLabel || alt}
           </span>
         )}

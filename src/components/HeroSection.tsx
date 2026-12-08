@@ -6,26 +6,6 @@ interface HeroSectionProps {
   onOpenContact: () => void;
 }
 
-const STAR_FIELD = [
-  { top: '8%', left: '12%', size: 1.5, opacity: 0.45 },
-  { top: '14%', left: '28%', size: 1, opacity: 0.3 },
-  { top: '11%', left: '46%', size: 1.5, opacity: 0.35 },
-  { top: '9%', left: '68%', size: 1, opacity: 0.4 },
-  { top: '16%', left: '84%', size: 2, opacity: 0.45 },
-  { top: '24%', left: '7%', size: 1.5, opacity: 0.35 },
-  { top: '29%', left: '19%', size: 1, opacity: 0.25 },
-  { top: '22%', left: '77%', size: 1.5, opacity: 0.35 },
-  { top: '31%', left: '92%', size: 1.5, opacity: 0.4 },
-  { top: '38%', left: '14%', size: 1, opacity: 0.3 },
-  { top: '42%', left: '34%', size: 1, opacity: 0.25 },
-  { top: '36%', left: '63%', size: 1, opacity: 0.25 },
-  { top: '44%', left: '86%', size: 1.5, opacity: 0.35 },
-  { top: '52%', left: '6%', size: 1.5, opacity: 0.3 },
-  { top: '49%', left: '24%', size: 1, opacity: 0.25 },
-  { top: '53%', left: '74%', size: 1, opacity: 0.3 },
-  { top: '56%', left: '94%', size: 1.5, opacity: 0.35 },
-];
-
 export function HeroSection({ onOpenContact }: HeroSectionProps) {
   const scrollToSection = (id: string) => {
     const el = document.getElementById(id);
@@ -36,113 +16,120 @@ export function HeroSection({ onOpenContact }: HeroSectionProps) {
 
   return (
     <section
-      className="min-h-screen flex flex-col justify-between relative bg-[#0A0612]"
-      style={{
-        overflowX: 'clip',
-        backgroundImage:
-          'radial-gradient(ellipse 78% 52% at 50% 40%, rgba(192, 38, 211, 0.22) 0%, rgba(244, 63, 94, 0.08) 38%, rgba(10, 6, 18, 0.97) 68%, #0A0612 100%)',
-      }}
+      className="min-h-screen flex flex-col justify-between relative bg-[#11100E]"
+      style={{ overflowX: 'clip' }}
     >
-      {/* Subtle dark starfield backdrop */}
-      <div aria-hidden="true" className="pointer-events-none absolute inset-0 z-0">
-        {STAR_FIELD.map((star, idx) => (
-          <span
-            key={idx}
-            className="absolute rounded-full bg-[#F0ABFC]"
-            style={{
-              top: star.top,
-              left: star.left,
-              width: `${star.size}px`,
-              height: `${star.size}px`,
-              opacity: star.opacity,
-            }}
-          />
-        ))}
-      </div>
-
-      {/* Existing 4-link top navigation menu preserved */}
-      <FadeIn as="header" delay={0} y={-20} immediate className="relative z-20">
-        <nav
-          aria-label="Primary navigation"
-          className="flex items-center justify-between px-6 md:px-10 pt-6 md:pt-8"
-        >
+      {/* Clean 3-zone top navigation bar */}
+      <FadeIn as="header" delay={0} y={-16} immediate className="relative z-20">
+        <div className="max-w-7xl mx-auto px-6 md:px-10 pt-6 md:pt-7 pb-4 border-b border-[#F5F2EB]/10 flex items-center justify-between gap-8">
           <a
             href="#about"
             onClick={(e) => {
               e.preventDefault();
-              scrollToSection('about');
+              window.scrollTo({ top: 0, behavior: 'smooth' });
             }}
-            className="text-[#FAF5FF] font-medium uppercase tracking-wider text-sm md:text-lg lg:text-[1.4rem] hover:text-[#F0ABFC] transition-colors duration-200 whitespace-nowrap shrink-0"
+            className="font-display text-lg sm:text-xl font-semibold text-[#F5F2EB] whitespace-nowrap shrink-0 hover:text-[#E05A33] transition-colors duration-150"
           >
-            About
+            Shafaq Akbar
           </a>
-          <a
-            href="#services"
-            onClick={(e) => {
-              e.preventDefault();
-              scrollToSection('services');
-            }}
-            className="text-[#FAF5FF] font-medium uppercase tracking-wider text-sm md:text-lg lg:text-[1.4rem] hover:text-[#F0ABFC] transition-colors duration-200 whitespace-nowrap shrink-0"
+
+          <nav
+            aria-label="Primary navigation"
+            className="hidden sm:flex items-center gap-7 text-sm font-medium text-[#A8A298]"
           >
-            Services
-          </a>
-          <a
-            href="#projects"
-            onClick={(e) => {
-              e.preventDefault();
-              scrollToSection('projects');
-            }}
-            className="text-[#FAF5FF] font-medium uppercase tracking-wider text-sm md:text-lg lg:text-[1.4rem] hover:text-[#F0ABFC] transition-colors duration-200 whitespace-nowrap shrink-0"
-          >
-            Projects
-          </a>
-          <button
-            type="button"
-            onClick={onOpenContact}
-            className="text-[#FAF5FF] font-medium uppercase tracking-wider text-sm md:text-lg lg:text-[1.4rem] hover:text-[#F0ABFC] transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer bg-transparent border-0"
-          >
-            Contact
-          </button>
-        </nav>
+            <a
+              href="#about"
+              onClick={(e) => {
+                e.preventDefault();
+                scrollToSection('about');
+              }}
+              className="hover:text-[#F5F2EB] hover:underline underline-offset-4 transition-colors duration-150 whitespace-nowrap shrink-0"
+            >
+              About
+            </a>
+            <a
+              href="#services"
+              onClick={(e) => {
+                e.preventDefault();
+                scrollToSection('services');
+              }}
+              className="hover:text-[#F5F2EB] hover:underline underline-offset-4 transition-colors duration-150 whitespace-nowrap shrink-0"
+            >
+              Services
+            </a>
+            <a
+              href="#projects"
+              onClick={(e) => {
+                e.preventDefault();
+                scrollToSection('projects');
+              }}
+              className="hover:text-[#F5F2EB] hover:underline underline-offset-4 transition-colors duration-150 whitespace-nowrap shrink-0"
+            >
+              Projects
+            </a>
+            <a
+              href="#tools"
+              onClick={(e) => {
+                e.preventDefault();
+                scrollToSection('tools');
+              }}
+              className="hover:text-[#F5F2EB] hover:underline underline-offset-4 transition-colors duration-150 whitespace-nowrap shrink-0"
+            >
+              Tools
+            </a>
+          </nav>
+
+          <div className="shrink-0">
+            <button
+              type="button"
+              onClick={onOpenContact}
+              className="rounded-lg border border-[#F5F2EB]/25 hover:border-[#D94E28] hover:text-[#FAF7F2] text-[#F5F2EB] text-xs sm:text-sm font-medium px-4 py-2 transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer bg-transparent"
+            >
+              Contact
+            </button>
+          </div>
+        </div>
       </FadeIn>
 
-      {/* Centered glowing bold headline & subtitle */}
-      <div className="relative z-10 flex flex-col items-center justify-center text-center px-5 sm:px-8 pt-10 sm:pt-14 md:pt-16 pb-6 sm:pb-8">
-        <FadeIn delay={0.1} y={32} immediate>
+      {/* Editorial hero headline & clear positioning */}
+      <div className="relative z-10 flex flex-col items-center justify-center text-center px-5 sm:px-8 pt-12 sm:pt-16 md:pt-20 pb-8 sm:pb-10">
+        <FadeIn delay={0.08} y={24} immediate>
           <h1
-            className="text-[#FAF5FF] font-black uppercase tracking-tight leading-[0.93] max-w-5xl select-none"
+            className="font-display font-bold text-[#F5F2EB] leading-[0.95] max-w-4xl select-none"
             style={{
-              fontSize: 'clamp(2.5rem, 6.4vw, 5.6rem)',
-              textShadow: '0 0 42px rgba(217, 70, 239, 0.4)',
+              fontSize: 'clamp(2.65rem, 6.4vw, 5.4rem)',
               textWrap: 'balance',
             }}
           >
-            MAKE THEM STOP
+            Make Them Stop
             <br />
-            THE SCROLL.
+            the Scroll.
           </h1>
         </FadeIn>
 
-        <FadeIn delay={0.22} y={20} immediate>
+        <FadeIn delay={0.18} y={18} immediate>
           <p
-            className="mt-5 sm:mt-6 max-w-2xl text-[#A89BBF] font-light leading-relaxed"
-            style={{ fontSize: 'clamp(0.9rem, 1.28vw, 1.1rem)' }}
+            className="mt-5 sm:mt-6 max-w-2xl text-[#A8A298] font-normal leading-relaxed"
+            style={{
+              fontSize: 'clamp(0.95rem, 1.28vw, 1.12rem)',
+              textWrap: 'balance',
+            }}
           >
-            <strong className="text-[#F472B6] font-semibold">
-              Shafaq Akbar &mdash; Growth &amp; Social Media Strategist
+            <strong className="text-[#F5F2EB] font-semibold">
+              Shafaq Akbar &mdash; Social Media &amp; Growth Strategist
             </strong>{' '}
             helping D2C, SaaS, and B2B brands turn attention into pipeline
             through high-ROAS Meta ads, Page-1 SEO, conversion copy, and UI/UX.
           </p>
         </FadeIn>
 
-        <FadeIn delay={0.3} y={20} immediate className="mt-6 sm:mt-8">
+        <FadeIn delay={0.26} y={16} immediate className="mt-7 sm:mt-8">
           <ContactButton onClick={onOpenContact} label="Start a Project" />
         </FadeIn>
       </div>
 
-      {/* Curved 3D auto-scrolling showcase of social media samples */}
-      <FadeIn delay={0.36} y={30} immediate className="relative z-10 w-full mt-auto">
+      {/* Curved 3D showcase of campaign & UI work */}
+      <FadeIn delay={0.32} y={24} immediate className="relative z-10 w-full mt-auto">
         <CurvedHeroCarousel />
       </FadeIn>
     </section>

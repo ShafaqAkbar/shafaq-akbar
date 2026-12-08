@@ -1,15 +1,6 @@
 export const HERO_PORTRAIT_URL =
   '/src/assets/images/shafaq_studio_hijab_only_1794846354722.jpg';
 
-export const ABOUT_DECOR_IMAGES = {
-  moon: 'https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/moon_icon.11395d36.png',
-  object3d:
-    'https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/p59_1.4659672e.png',
-  lego: 'https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/lego_icon-1.703bb594.png',
-  group3d:
-    'https://shrug-person-78902957.figma.site/_components/v2/ebb2b8f25d8e24d5f0a5ca8af4c950de81aa2fd7/Group_134-1.2e04f3ce.png',
-};
-
 export interface SocialMediaSample {
   src: string;
   alt: string;
@@ -649,99 +640,6 @@ export const PROJECTS: ProjectItem[] = [
         caption: 'Calm editorial podcast queue, dark chapter player & 1-tap transcript highlight saving.',
       },
     ],
-  },
-];
-
-export type SampleCategory =
-  | 'Mobile Apps'
-  | 'Websites'
-  | 'SaaS & Dashboards'
-  | 'E-Commerce';
-
-export interface WebsiteSample {
-  id: string;
-  title: string;
-  category: SampleCategory;
-  year: string;
-  tagline: string;
-  description: string;
-  highlights: string[];
-  image: string;
-  palette: string[];
-}
-
-export const WEBSITE_SAMPLES: WebsiteSample[] = [
-  {
-    id: 'finly-mobile-banking',
-    title: 'Finly Mobile Banking App',
-    category: 'Mobile Apps',
-    year: '2026',
-    tagline: 'Three-screen iOS fintech experience for instant transfers & spend clarity.',
-    description:
-      'Human-centered mobile banking UI designed around calm visual hierarchy, 1-tap peer transfers, monthly category analytics, and friction-free confirmation flows.',
-    highlights: ['iOS Design System', 'Transfer Flow UX', 'Spend Analytics'],
-    image: '/src/assets/images/ui_sample_finly_app_clean_1795209516652.jpg',
-    palette: ['#F7F4EC', '#1D4ED8', '#1E293B'],
-  },
-  {
-    id: 'kobe-atelier-web',
-    title: 'Kobe Atelier Architecture',
-    category: 'Websites',
-    year: '2026',
-    tagline: 'Editorial desktop & mobile flagship built around spatial light and restraint.',
-    description:
-      'Responsive studio website pairing timeless serif typography, generous architectural whitespace, and fluid mobile breakpoints to showcase residential work.',
-    highlights: ['Responsive Grid', 'Editorial Typography', 'Mobile Flagship'],
-    image: '/src/assets/images/ui_sample_forma_web_16x9_1795209474607.jpg',
-    palette: ['#FAF9F6', '#D6CFC7', '#1C1917'],
-  },
-  {
-    id: 'sora-health-app',
-    title: 'Sora Health & Sleep Tracker',
-    category: 'Mobile Apps',
-    year: '2026',
-    tagline: 'Calm biometric recovery scoring, guided breathwork, and sleep consistency.',
-    description:
-      'Tactile mobile wellness interface balancing morning readiness rings, soothing audio wind-down sessions, and weekly sleep trend charts without clinical clutter.',
-    highlights: ['Biometric Rings', 'Audio Player UI', 'Sleep Telemetry'],
-    image: '/src/assets/images/ui_sample_vitals_app_clean_1795209516829.jpg',
-    palette: ['#DCE6E1', '#E7B089', '#1F2937'],
-  },
-  {
-    id: 'metricflow-saas-dashboard',
-    title: 'MetricFlow Revenue Suite',
-    category: 'SaaS & Dashboards',
-    year: '2026',
-    tagline: 'B2B subscription intelligence dashboard with cohort growth and MRR tables.',
-    description:
-      'Clean web application interface engineered for RevOps and founders, unifying live MRR KPI cards, stacked revenue area charts, and searchable customer retention tables.',
-    highlights: ['SaaS Web App UI', 'Data Visualization', 'Account Tables'],
-    image: '/src/assets/images/ui_sample_metricflow_saas_clean_1795209516611.jpg',
-    palette: ['#F8FAFC', '#4338CA', '#0F766E'],
-  },
-  {
-    id: 'harvest-grocery-app',
-    title: 'Harvest Fresh Delivery App',
-    category: 'Mobile Apps',
-    year: '2026',
-    tagline: 'Local farm-to-door mobile commerce with live 14-minute courier tracking.',
-    description:
-      'Warm, appetite-driven iOS grocery app covering category discovery, artisan item quick-add, live delivery ETA progress bars, and streamlined 1-tap checkout.',
-    highlights: ['Mobile Commerce', 'Live Order Tracking', '1-Tap Checkout'],
-    image: '/src/assets/images/ui_sample_cartly_app_16x9_1795209474409.jpg',
-    palette: ['#F9F6F0', '#166534', '#D97706'],
-  },
-  {
-    id: 'solace-home-ecommerce',
-    title: 'Solace Home Ceramics Store',
-    category: 'E-Commerce',
-    year: '2026',
-    tagline: 'Artisan stoneware desktop & mobile storefront engineered for high AOV.',
-    description:
-      'Sensory digital retail flagship combining warm product photography, clear price-first merchandising cards, and synced mobile product detail pages.',
-    highlights: ['D2C Storefront UI', 'Product Merchandising', 'Mobile PDP'],
-    image: '/src/assets/images/ui_sample_solace_ecom_16x9_1795209474770.jpg',
-    palette: ['#F5EFE6', '#9C7A5B', '#292524'],
   },
 ];
 

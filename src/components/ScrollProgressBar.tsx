@@ -14,12 +14,10 @@ export function ScrollProgressBar() {
       className="fixed top-0 left-0 right-0 h-[2px] z-50 pointer-events-none bg-transparent"
     >
       <motion.div
-        className="h-full w-full"
+        className="h-full w-full bg-[#D94E28]"
         style={{
           scaleX,
           transformOrigin: '0% 50%',
-          background:
-            'linear-gradient(90deg, #7E22CE 0%, #D946EF 55%, #F43F5E 100%)',
           willChange: 'transform',
         }}
       />

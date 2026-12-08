@@ -35,7 +35,7 @@ function ProjectCard({
     <div
       className={
         isStacked
-          ? 'min-h-[85vh] py-4 flex items-start justify-center sticky top-24 md:top-32'
+          ? 'min-h-[85vh] py-4 flex items-start justify-center sticky top-24 md:top-28'
           : 'flex items-start justify-center mb-10'
       }
     >
@@ -45,30 +45,30 @@ function ProjectCard({
           top: isStacked ? `${index * 24}px` : undefined,
           transformOrigin: 'top center',
         }}
-        initial={{ opacity: 0, y: isStacked ? 36 : 24 }}
+        initial={{ opacity: 0, y: isStacked ? 28 : 20 }}
         whileInView={isStacked ? { opacity: 1, y: 0 } : undefined}
         animate={!isStacked ? { opacity: 1, y: 0 } : undefined}
         viewport={
           isStacked ? { once: true, margin: '-40px', amount: 0.04 } : undefined
         }
         transition={{
-          duration: isStacked ? 0.58 : 0.35,
+          duration: isStacked ? 0.5 : 0.3,
           ease: [0.16, 1, 0.3, 1],
         }}
-        className="relative w-full rounded-[40px] sm:rounded-[50px] md:rounded-[60px] border-2 border-[#D946EF]/45 bg-[#140D24] p-4 sm:p-6 md:p-8 shadow-[0_-12px_40px_rgba(0,0,0,0.7)]"
+        className="relative w-full rounded-2xl border border-[#F5F2EB]/14 bg-[#181613] p-5 sm:p-7 md:p-9 shadow-[0_-12px_36px_rgba(0,0,0,0.55)]"
       >
-        <div className="flex flex-wrap items-center justify-between gap-4 mb-4 sm:mb-6 px-2 sm:px-3">
-          <div className="flex items-center gap-4 sm:gap-7 md:gap-10">
+        <div className="flex flex-wrap items-center justify-between gap-4 mb-6 pb-4 border-b border-[#F5F2EB]/10">
+          <div className="flex items-baseline gap-4 sm:gap-6">
             <span
-              className="font-black leading-none text-[#E879F9] tabular-nums"
-              style={{ fontSize: 'clamp(2.5rem, 7vw, 96px)' }}
+              className="font-display font-bold leading-none text-[#E05A33] tabular-nums"
+              style={{ fontSize: 'clamp(2rem, 4.5vw, 4rem)' }}
             >
               {project.number}
             </span>
 
             <h3
-              className="font-medium uppercase text-[#FAF5FF] leading-tight"
-              style={{ fontSize: 'clamp(1.05rem, 2.2vw, 2.1rem)' }}
+              className="font-display font-semibold text-[#F5F2EB] leading-tight"
+              style={{ fontSize: 'clamp(1.2rem, 2.3vw, 2rem)' }}
             >
               {project.name}
             </h3>
@@ -79,7 +79,7 @@ function ProjectCard({
 
         {project.brandCollections && project.brandCollections.length > 0 ? (
           <div
-            className={`grid gap-4 ${
+            className={`grid gap-5 ${
               project.brandCollections.length === 1
                 ? 'grid-cols-1'
                 : project.brandCollections.length === 2
@@ -96,18 +96,18 @@ function ProjectCard({
                   type="button"
                   onClick={() => onSelectProject(project, brandIdx)}
                   aria-label={`View ${brand.brandName} (${brand.images.length} ${isSingleBoard ? 'board' : 'designs'})`}
-                  initial={{ opacity: 0, y: 20 }}
+                  initial={{ opacity: 0, y: 16 }}
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true, margin: '-20px', amount: 0.05 }}
                   transition={{
-                    duration: 0.45,
-                    delay: Math.min(brandIdx * 0.05, 0.25),
+                    duration: 0.4,
+                    delay: Math.min(brandIdx * 0.04, 0.2),
                     ease: [0.16, 1, 0.3, 1],
                   }}
-                  className="w-full overflow-hidden rounded-[28px] sm:rounded-[34px] bg-[#0D0818] border border-[#D946EF]/25 hover:border-[#D946EF]/65 transition-colors p-3 flex flex-col gap-3 cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D946EF] text-left"
+                  className="w-full rounded-xl bg-[#11100E] border border-[#F5F2EB]/10 hover:border-[#D94E28]/70 transition-colors p-3 flex flex-col gap-3 cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D94E28] text-left"
                 >
                   <div
-                    className={`w-full rounded-[20px] sm:rounded-[24px] bg-[#140D24] flex items-center justify-center overflow-hidden ${
+                    className={`w-full rounded-lg bg-[#1F1D19] flex items-center justify-center overflow-hidden ${
                       useWidescreenFrame ? 'p-0' : 'p-2'
                     } ${
                       project.brandCollections!.length === 1
@@ -124,16 +124,16 @@ function ProjectCard({
                       className={`w-full h-full transition-transform duration-500 ease-out group-hover:scale-[1.03] ${
                         useWidescreenFrame
                           ? 'object-cover object-center'
-                          : 'object-contain rounded-[14px]'
+                          : 'object-contain rounded-md'
                       }`}
                     />
                   </div>
-                  <div className="px-2 pb-1 flex flex-col gap-1.5">
+                  <div className="px-1 pb-0.5 flex flex-col gap-1">
                     <div className="flex items-center justify-between gap-2">
-                      <span className="text-sm sm:text-base font-semibold tracking-tight text-[#FAF5FF] truncate">
+                      <span className="text-sm sm:text-base font-semibold tracking-tight text-[#F5F2EB] truncate">
                         {brand.brandName}
                       </span>
-                      <span className="text-xs uppercase tracking-wider text-[#E879F9] tabular-nums shrink-0">
+                      <span className="text-xs font-medium text-[#E05A33] tabular-nums shrink-0">
                         {brand.badgeLabel
                           ? brand.badgeLabel
                           : isSingleBoard
@@ -142,7 +142,7 @@ function ProjectCard({
                       </span>
                     </div>
                     {brand.caption && (
-                      <p className="text-xs font-light text-[#A89BBF] leading-snug line-clamp-2">
+                      <p className="text-xs font-normal text-[#A8A298] leading-snug line-clamp-2">
                         {brand.caption}
                       </p>
                     )}
@@ -152,13 +152,13 @@ function ProjectCard({
             })}
           </div>
         ) : (
-          <div className="flex flex-col md:flex-row gap-3 sm:gap-4 items-stretch">
-            <div className="w-full md:w-[40%] flex flex-col gap-3 sm:gap-4">
+          <div className="flex flex-col md:flex-row gap-4 items-stretch">
+            <div className="w-full md:w-[40%] flex flex-col gap-4">
               <button
                 type="button"
                 onClick={() => onSelectProject(project, 0)}
                 aria-label={`View ${project.name} showcase 1`}
-                className="w-full overflow-hidden rounded-[40px] sm:rounded-[50px] md:rounded-[60px] block cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D946EF]"
+                className="w-full overflow-hidden rounded-xl block cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D94E28]"
                 style={{ height: 'clamp(130px, 16vw, 230px)' }}
               >
                 <ResilientImage
@@ -173,7 +173,7 @@ function ProjectCard({
                 type="button"
                 onClick={() => onSelectProject(project, 1)}
                 aria-label={`View ${project.name} showcase 2`}
-                className="w-full overflow-hidden rounded-[40px] sm:rounded-[50px] md:rounded-[60px] block cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D946EF]"
+                className="w-full overflow-hidden rounded-xl block cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D94E28]"
                 style={{ height: 'clamp(160px, 22vw, 340px)' }}
               >
                 <ResilientImage
@@ -190,7 +190,7 @@ function ProjectCard({
                 type="button"
                 onClick={() => onSelectProject(project, 2)}
                 aria-label={`View ${project.name} featured showcase`}
-                className="w-full h-[220px] md:h-full overflow-hidden rounded-[40px] sm:rounded-[50px] md:rounded-[60px] block cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D946EF]"
+                className="w-full h-[220px] md:h-full overflow-hidden rounded-xl block cursor-pointer group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D94E28]"
               >
                 <ResilientImage
                   src={project.col2Image}
@@ -246,27 +246,29 @@ export function ProjectsSection({
   return (
     <section
       id="projects"
-      className="bg-[#0A0612] rounded-t-[40px] sm:rounded-t-[50px] md:rounded-t-[60px] -mt-10 sm:-mt-12 md:-mt-14 relative z-10 px-5 sm:px-8 md:px-10 pt-20 sm:pt-24 md:pt-32 pb-20 sm:pb-28"
+      className="bg-[#11100E] border-t border-[#F5F2EB]/10 relative z-10 px-5 sm:px-8 md:px-10 pt-20 sm:pt-28 pb-20 sm:pb-28"
     >
-      <FadeIn delay={0} y={40}>
+      <FadeIn delay={0} y={24}>
         <h2
-          className="hero-heading font-black uppercase text-center leading-none tracking-tight mb-4"
-          style={{ fontSize: 'clamp(3rem, 12vw, 160px)' }}
+          className="font-display font-bold text-[#F5F2EB] text-center leading-none mb-4"
+          style={{ fontSize: 'clamp(3rem, 10vw, 7.5rem)' }}
         >
           Projects
         </h2>
-        <p className="text-sm sm:text-base font-light text-[#A89BBF] text-center max-w-2xl mx-auto mb-8 sm:mb-10">
+        <p
+          className="text-sm sm:text-base font-normal text-[#A8A298] text-center max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed"
+          style={{ textWrap: 'balance' }}
+        >
           Proven growth deliverables across social media campaigns, Page-1 SEO,
           Meta ads, B2B lead funnels, WordPress, and web &amp; mobile UI/UX.
         </p>
       </FadeIn>
 
-      <FadeIn delay={0.12} y={24}>
-        {/* Interactive category filter synced with Services arrows */}
+      <FadeIn delay={0.1} y={18}>
         <div
           role="tablist"
           aria-label="Filter projects by service category"
-          className="max-w-5xl mx-auto flex flex-wrap items-center justify-center gap-2 p-2 rounded-2xl bg-[#140D24] border border-[#D946EF]/25 mb-12 sm:mb-16"
+          className="max-w-fit mx-auto flex flex-wrap items-center justify-center gap-1 p-1.5 rounded-xl bg-[#181613] border border-[#F5F2EB]/12 mb-12 sm:mb-14"
         >
           {FILTER_TABS.map((tab) => {
             const isActive = activeCategory === tab.value;
@@ -277,10 +279,10 @@ export function ProjectsSection({
                 role="tab"
                 aria-selected={isActive}
                 onClick={() => onChangeCategory(tab.value)}
-                className={`px-3.5 py-2 rounded-xl text-xs uppercase tracking-wider font-medium transition-colors duration-200 whitespace-nowrap shrink-0 cursor-pointer ${
+                className={`px-3 py-2 rounded-lg text-xs font-medium transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer ${
                   isActive
-                    ? 'bg-[#C026D3] text-white'
-                    : 'text-[#A89BBF] hover:text-[#FAF5FF]'
+                    ? 'bg-[#D94E28] text-[#FAF7F2]'
+                    : 'text-[#A8A298] hover:text-[#F5F2EB]'
                 }`}
               >
                 {tab.shortLabel}
